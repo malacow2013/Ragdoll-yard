@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.ragdollyard",
+  "appName": "Ragdoll Yard",
+  "webDir": "www",
+  "backgroundColor": "#8cc8f0",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}
